@@ -18,7 +18,7 @@
 <path d="M0 645 Q230 590 430 645 T820 620 T1200 620" fill="none" stroke="#fff9f2" stroke-width="5" opacity=".55"/>
 <path d="M0 700 Q250 650 480 695 T930 680 T1200 690" fill="none" stroke="#fff" stroke-width="3" opacity=".5"/>
 <!-- distant peach grove -->
-<g opacity=".65" fill="#c9829a"><circle cx="170" cy="410" r="56"/><circle cx="230" cy="385" r="47"/><circle cx="300" cy="430" r="65/><circle cx="930" cy="395" r="62"/><circle cx="1010" cy="420" r="55"/></g>
+<g opacity=".65" fill="#c9829a"><circle cx="170" cy="410" r="56"/><circle cx="230" cy="385" r="47"/><circle cx="300" cy="430" r="65"/><circle cx="930" cy="395" r="62"/><circle cx="1010" cy="420" r="55"/></g>
 <!-- elegant flowering branch -->
 <path d="M-20 40 Q130 100 210 205 T390 315 M70 125 Q150 130 215 80 M175 190 Q245 185 300 130 M270 260 Q350 250 405 205" fill="none" stroke="#79524d" stroke-width="12" stroke-linecap="round"/>
 <path d="M-10 35 Q130 95 210 205 T390 315" fill="none" stroke="#b57b79" stroke-width="5" stroke-linecap="round"/>
