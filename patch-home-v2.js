@@ -61,7 +61,7 @@ function boot(){
 
 <section class="jlf-hero">
 
-  <div class="jlf-hero-art" role="img" aria-label="筠玲老師"></div>
+  <img class="jlf-hero-art" src="homepage-20261218.jpeg" width="1672" height="941" alt="筠玲老師與東方紫易經文化傳播介紹：命運超市、教學、培訓">
 
   <div class="jlf-hero-copy">
 
@@ -2449,6 +2449,20 @@ body.jlf-feature-mode
 
 `;
 
+
+  /* 首頁照片包含完整標題與介紹；保留文字供輔助閱讀，畫面避免重疊。 */
+  style.textContent += `
+    #jl-home-final .jlf-hero{height:auto;aspect-ratio:1672/941;background:none}
+    #jl-home-final .jlf-hero::before,#jl-home-final .jlf-hero::after{display:none}
+    #jl-home-final .jlf-hero-art{display:block;width:100%;height:auto;max-width:none;object-fit:contain}
+    #jl-home-final .jlf-hero-copy,#jl-home-final .jlf-quote{
+      position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+      clip-path:inset(50%);white-space:nowrap;border:0
+    }
+    #jl-home-final .jlf-mini-teacher{
+      background-image:url("homepage-20261218.jpeg");background-size:auto 185%;background-position:20% 35%
+    }
+  `;
 
   document.head.appendChild(
     style
