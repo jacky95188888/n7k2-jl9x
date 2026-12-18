@@ -1146,8 +1146,7 @@ background:url('hero.jpeg') center top/cover no-repeat;
 <section class="card" id="jiugong-shortcut" aria-label="奇門手機號碼預測盤快捷入口" style="border:1px solid #b78c39;background:linear-gradient(135deg,#fffdf8,#f8edf8);text-align:center">
 <h2 style="margin-bottom:10px">奇門手機號碼預測盤</h2>
 <p style="font-size:13px;color:#66576a;margin:0 0 14px">輸入手機號碼，查看九宮格落宮與數字分布。不需先填生日或排盤。</p>
-<button type="button" id="jump-jiugong" style="display:block;width:100%;min-height:50px;border:0;border-radius:10px;background:#6c287b;color:#fff;font-weight:800;font-size:16px;cursor:pointer">開啟九宮格號碼分析 ↓</button>
-<p id="jiugong-entry-status" style="font-size:12px;margin:9px 0 0;color:#806c7f" aria-live="polite"></p>
+<a href="./jiugong-phone.html" style="display:block;width:100%;padding:15px 12px;border-radius:10px;background:#6c287b;color:#fff;font-weight:800;font-size:16px;text-decoration:none">進入原版九宮格號碼分析 →</a>
 </section>
 <div id="plugs0"></div>
 
@@ -1607,15 +1606,5 @@ function drawPro(){
 <script src="patch-home-v2.js?v=hero-mobile-20261218b"></script>
 <script src="quick-nav.js?v=jly-only-v27"></script>
 <script defer src="https://jacky95188888.github.io/-/tool-analytics-client.js?v=20261016" data-tool="n7k2-jl9x"></script>
-<script id="jiugong-shortcut-handler">
-(function(){
-var btn=document.getElementById('jump-jiugong'),status=document.getElementById('jiugong-entry-status');
-if(!btn)return;
-btn.addEventListener('click',function(){
- var target=document.getElementById('jg-ph');
- if(target){var card=target.closest('.card')||target;card.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){try{target.focus({preventScroll:true})}catch(e){target.focus()}},400);status.textContent='已開啟九宮格，請輸入手機號碼。';return}
- status.textContent='九宮格模組尚未載入，請重新整理頁面。';
-});
-})();
-</script></body>
+</body>
 </html>
