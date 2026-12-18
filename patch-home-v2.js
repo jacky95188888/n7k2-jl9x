@@ -2452,9 +2452,9 @@ body.jlf-feature-mode
 
   /* 首頁照片包含完整標題與介紹；保留文字供輔助閱讀，畫面避免重疊。 */
   style.textContent += `
-    #jl-home-final .jlf-hero{height:auto;aspect-ratio:1672/941;background:none}
+    #jl-home-final .jlf-hero{height:auto;aspect-ratio:auto;background:none}
     #jl-home-final .jlf-hero::before,#jl-home-final .jlf-hero::after{display:none}
-    #jl-home-final .jlf-hero-art{display:block;width:100%;height:auto;max-width:none;object-fit:contain}
+    #jl-home-final .jlf-hero-art{display:block;width:100%;max-width:100%;height:auto;object-fit:contain}
     #jl-home-final .jlf-hero-copy,#jl-home-final .jlf-quote{
       position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
       clip-path:inset(50%);white-space:nowrap;border:0
