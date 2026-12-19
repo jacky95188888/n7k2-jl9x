@@ -61,7 +61,10 @@ h2::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-5
 .quick{display:flex;gap:8px;margin-top:12px}
 .quick button{flex:1;padding:9px 4px;border:1px solid var(--line);background:transparent;
   color:#66584a;font-family:var(--ser);font-size:12.5px;letter-spacing:.1em;cursor:pointer}
-.quick button:active{background:#f0e9dc}
+.quick button:active{transform:scale(.95)}
+.quick button{border-radius:12px;min-height:48px;background:linear-gradient(180deg,#fffdf9,#f8f1e9);border:1px solid #d9c5a5;color:#633c65;font-size:16px;font-weight:700;box-shadow:0 3px 0 #e5d9c8;transition:background .2s,color .2s,transform .15s,box-shadow .2s,border-color .2s}
+.quick button.is-selected,.quick button[aria-pressed="true"]{background:linear-gradient(135deg,#57235f,#91418a);color:#fff;border:2px solid #d7b56c;box-shadow:0 3px 12px rgba(99,37,105,.25),inset 0 1px rgba(255,255,255,.18)}
+.quick button:focus-visible{outline:3px solid #d7b56c;outline-offset:3px}
 
 /* 日期主體 */
 .date-main{text-align:center;padding:4px 0 2px}
@@ -705,7 +708,17 @@ function fromVal(v){
 var today=new Date();
 $('dt').value=toVal(today);
 
-function show(d){ if(d){ $('dt').value=toVal(d); render(d); } }
+function syncQuick(d){
+  var val=toVal(d), base=new Date();
+  [].forEach.call(document.querySelectorAll('.quick button'),function(b){
+    var target=new Date(base.getFullYear(),base.getMonth(),base.getDate());
+    target.setDate(target.getDate()+(+b.dataset.o));
+    var selected=toVal(target)===val;
+    b.classList.toggle('is-selected',selected);
+    b.setAttribute('aria-pressed',selected?'true':'false');
+  });
+}
+function show(d){ if(d){ $('dt').value=toVal(d); syncQuick(d); render(d); } }
 
 $('go').addEventListener('click',function(){
   var d=fromVal($('dt').value);
@@ -721,8 +734,8 @@ $('go').addEventListener('click',function(){
 
 /* 等 CDN 載完再畫第一次 */
 (function waitLib(n){
-  if(typeof Solar!=='undefined'){ render(today); return; }
-  if(n>40){ render(today); return; }
+  if(typeof Solar!=='undefined'){ show(today); return; }
+  if(n>40){ show(today); return; }
   setTimeout(function(){waitLib(n+1);},100);
 })(0);
 
