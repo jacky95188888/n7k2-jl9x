@@ -575,6 +575,11 @@ function render(date){
   var xiongsha=arr(safe(function(){return lunar.getDayXiongSha();},[]));
   var wuhou=safe(function(){return lunar.getWuHou();},'');
   var daylu=safe(function(){return lunar.getDayLu();},'');
+  var jianchu=safe(function(){return lunar.getZhiXing();},'');
+  var tianshen=safe(function(){return lunar.getDayTianShen();},'');
+  var tianshenLuck=safe(function(){return lunar.getDayTianShenLuck();},'');
+  var chongAnimal=safe(function(){return lunar.getDayChongShengXiao();},'');
+  var shaDirection=tradDirection(safe(function(){return lunar.getDaySha();},''));
   var daystar=safe(function(){var s=lunar.getDayNineStar();return s.getNumber()+' '+s.getColor()+' '+s.getName();},'');
 
   /* 節氣區間 */
@@ -617,6 +622,9 @@ function render(date){
    + '</div></div>';
 
   h+='<div class="card rz-result-card rz-detail-card"><h2><span class="rz-title-icon">'+ico('scroll')+'</span>老 黃 曆 詳 解</h2><div class="detail-list">'
+   + detailItem('scroll','建除十二神',esc(jianchu?jianchu+'日':'—'))
+   + detailItem('stars','黃道值神',esc(tianshen?(tianshen+'・'+tianshenLuck):'—'))
+   + detailItem('ban','本日沖煞',esc((chongAnimal?'沖'+chongAnimal:'')+(shaDirection?'・煞'+shaDirection:'')))
    + detailItem('scroll','彭祖百忌',esc(pengzu.join('；')||'—'))
    + detailItem('crown','本日命祿',esc(daylu||'—'))
    + detailItem('stars','星曜',esc(daystar||'—'))
@@ -624,6 +632,14 @@ function render(date){
    + detailItem('ban','凶煞',esc(xiongsha.join('、')||'—'))
    + detailItem('leaf','本日物候',esc(wuhou||'—'))
    + '</div></div>';
+
+  /* 生肖沖煞：依所選日期即時計算，不套用外部文章範例。 */
+  if(chongAnimal||shaDirection){
+    h+='<div class="card rz-result-card rz-sx-card"><h2><span class="rz-title-icon">'+ico('ban')+'</span>當 日 沖 煞</h2>'
+      +'<div class="detail-list">'+detailItem('zodiac','生肖相沖',esc(chongAnimal?'沖'+chongAnimal:'—'))
+      +detailItem('compass','煞方',esc(shaDirection||'—'))+'</div>'
+      +'<div class="note">依傳統黃曆日支沖煞推算，僅供民俗文化參考；不代表個人必須迴避活動。</div></div>';
+  }
 
   /* 方位 */
   var pos=[
