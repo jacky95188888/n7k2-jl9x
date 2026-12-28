@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#4d075d">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
-<title>桃花神數 · 筠玲易數</title>
+<title>桃花神數 · 紫鹿老師</title>
 <link rel="stylesheet" href="theme-v3.css?v=1">
 <style>
 :root{--purple:#651078;--purple2:#a726c1;--purple3:#390442;--gold:#d4aa39;--gold2:#f4dc85;--paper:#fff8ff;--ink:#3d2443;--dim:#806d84;--line:#dfbfe5;--ser:"Noto Serif TC","Songti TC",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}
@@ -94,7 +94,7 @@ body.jl-page-taohua .footer{background:radial-gradient(circle at 88% 25%,#d85ce7
 
   <header class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">筠玲易數 · 問事取數</p>
+      <p class="eyebrow">紫鹿老師 · 問事取數</p>
       <h1>桃花神數<small>四枚玉錢 · 四次取數 · 一事一問</small></h1>
       <p>靜心想著同一件事，依序記下四次取到的數字，對照 256 組教材原判，整理目前局勢與下一步提醒。</p>
     </div>
@@ -158,10 +158,10 @@ body.jl-page-taohua .footer{background:radial-gradient(circle at 88% 25%,#d85ce7
     </div>
     <div class="tags" id="result-tags"></div>
     <div class="result-actions"><button class="btn voice" type="button" id="speak">▶ 語音解讀</button><button class="btn ghost" type="button" id="again">再問另一件事</button><button class="btn primary" type="button" id="share">分享這次結果</button></div>
-    <div class="source-note">本頁依老師提供的《桃花女隔夜神算》教材建立。傳統術數用語供自我整理與文化參考，不代表確定事件；涉及醫療、法律、投資或人身安全時，請另詢合格專業人士。</div>
+    <div class="source-note">本頁依老師提供的教材整理。傳統術數用語供自我整理與文化參考，不代表確定事件；涉及醫療、法律、投資或人身安全時，請另詢合格專業人士。</div>
   </section>
 
-  <footer class="footer"><b>一念起數 · 四序成文</b><p>筠玲（紫鹿）數字命理研究中心<br>所有取數與查表皆在本機完成。</p></footer>
+  <footer class="footer"><b>一念起數 · 四序成文</b><p>紫鹿老師數字命理研究中心<br>所有取數與查表皆在本機完成。</p></footer>
 </main>
 
 <script src="traditional-zh.js?v=traditional-v1"></script>
@@ -240,7 +240,7 @@ body.jl-page-taohua .footer{background:radial-gradient(circle at 88% 25%,#d85ce7
   function shareResult(){
     var code=digits.join('')||new URLSearchParams(location.search).get('code')||'';
     if(!code||!data[code])return;
-    var text='筠玲易數｜桃花神數 '+code+'\n'+data[code]+'\n'+location.origin+location.pathname+'?code='+code;
+    var text='紫鹿老師｜桃花神數 '+code+'\n'+data[code]+'\n'+location.origin+location.pathname+'?code='+code;
     if(navigator.share){navigator.share({title:'桃花神數 '+code,text:text}).catch(function(){});return;}
     if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){alert('結果已複製。');});return;}
     window.prompt('複製以下內容',text);
