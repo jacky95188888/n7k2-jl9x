@@ -10,7 +10,7 @@
         → 最上面加一張「功 能 選 單」，六個入口一次看到
      2. 外掛全部擠在「流年」後面 → 先講人，再講運
      3. 查字卡卡在排盤按鈕與結果中間 → 移出主動線
-     4. 八星磁場查詢／看日子 兩個出入口散在頁尾 → 收成一張導覽卡
+     4. 八星磁場查詢／黃道吉日 兩個出入口散在頁尾 → 收成一張導覽卡
 
    作法：不搬動 DOM，改用 flex 的 order 排序。
    每次排盤後重新套用，外掛重繪也不會亂掉。
@@ -202,7 +202,7 @@ function nav(out){
   card.id = 'ly-nav-card';
   card.innerHTML = '<h2>其 他 工 具</h2><div class="ly-nav">' +
     '<a href="bxcc.html">八星磁場查詢<small>手機、車牌、門牌</small></a>' +
-    '<a href="rz.html">看日子<small>宜忌、方位、吉時</small></a>' +
+    '<a href="rz.html">黃道吉日<small>宜忌、方位、吉時</small></a>' +
     '</div>';
   out.appendChild(card);
 
