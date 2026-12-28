@@ -1,4 +1,4 @@
-/* 筠玲易數 · 個資告知外掛
+/* 紫鹿老師 · 個資告知外掛
    第一次按下排盤時告知，同意後記在本機不再跳。
    頁尾會留一個「隱私與個資說明」連結，隨時可以再打開。
    全程不用 alert / confirm / prompt，iframe 內也能正常運作。
@@ -52,7 +52,7 @@
 
   var HTML =
     '<div class="jlp-card" role="dialog" aria-modal="true" aria-label="關於你輸入的生辰" >' +
-      '<p class="jlp-eyebrow">筠玲易數</p>' +
+      '<p class="jlp-eyebrow">紫鹿老師</p>' +
       '<h2 class="jlp-title jlp-t">關於你輸入的生辰</h2>' +
       '<hr class="jlp-rule">' +
       '<p>排盤需要你的<b>出生年月日與時辰</b>。這幾項屬於個人資料，先說清楚我們怎麼處理：</p>' +
