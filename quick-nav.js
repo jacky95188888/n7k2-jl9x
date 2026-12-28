@@ -1,4 +1,4 @@
-/* 筠玲易數｜首頁七項目錄控制器
+/* 紫鹿老師｜首頁七項目錄控制器
  * 老師確認版：首頁單欄、一排一功能；點擊後進入各自板頁。
  * 本檔取代舊左側「首／柱／宮…」快捷列，不再建立浮動導覽。
  */
@@ -19,7 +19,7 @@
     catalog.setAttribute('aria-labelledby','jl-catalog-title');
     catalog.innerHTML=
       '<div class="jl-catalog-heading">'+
-        '<small>JUN LING DESTINY DIRECTORY</small>'+
+        '<small>ZI LU DESTINY DIRECTORY</small>'+
         '<h2 id="jl-catalog-title">選擇您想查看的項目</h2>'+
         '<p>一排一功能・清楚好找・點擊即進入</p>'+
       '</div>'+
@@ -42,7 +42,7 @@
         '</a>'+
         '<a class="jl-catalog-row jl-tone-date" href="rz.html">'+
           '<span class="jl-catalog-icon jl-catalog-symbol">吉</span>'+
-          '<span class="jl-catalog-copy"><strong>選日子／擇日</strong><small>重要日程・吉日查詢</small></span><b aria-hidden="true">›</b>'+
+          '<span class="jl-catalog-copy"><strong>黃道吉日</strong><small>重要日程・吉日查詢</small></span><b aria-hidden="true">›</b>'+
         '</a>'+
         '<a class="jl-catalog-row jl-tone-course" href="courses.html">'+
           '<span class="jl-catalog-icon jl-catalog-symbol">課</span>'+
