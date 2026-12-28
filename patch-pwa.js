@@ -1,4 +1,4 @@
-/* 筠玲易數 · PWA 外掛
+/* 紫鹿老師 · PWA 外掛
    只要在 index.html 底部加一行 <script src="patch-pwa.js"></script> 就好，
    <head> 完全不用動。這支會自己補上 manifest、圖示、狀態列顏色，並註冊 Service Worker。
 */
@@ -25,7 +25,7 @@
   add('meta', { name: 'theme-color', content: '#8C2F26' });
   add('meta', { name: 'apple-mobile-web-app-capable', content: 'yes' });
   add('meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' });
-  add('meta', { name: 'apple-mobile-web-app-title', content: '筠玲易數' });
+  add('meta', { name: 'apple-mobile-web-app-title', content: '紫鹿老師' });
   add('meta', { name: 'mobile-web-app-capable', content: 'yes' });
 
   var toneTheme = document.createElement('link');
