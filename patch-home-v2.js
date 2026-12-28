@@ -1,5 +1,5 @@
 /* =========================================================
-   筠玲易數｜真 HTML 首頁｜自查正式版
+   紫鹿老師｜真 HTML 首頁｜自查正式版
    禁止：整頁設計圖、透明座標按鈕
    保留：原排盤與外掛功能核心
    ========================================================= */
@@ -43,8 +43,8 @@ function boot(){
   home.innerHTML=`
 <header class="jlf-header">
   <button class="jlf-brand" type="button" id="jlf-home">
-    <span class="jlf-seal">筠</span>
-    <strong>筠玲易數</strong>
+    <span class="jlf-seal">紫</span>
+    <strong>紫鹿老師</strong>
   </button>
 
   <nav class="jlf-nav">
@@ -61,7 +61,7 @@ function boot(){
 
 <section class="jlf-hero">
 
-  <img class="jlf-hero-art" src="homepage-20261218.jpeg" width="1672" height="941" alt="筠玲老師與東方紫易經文化傳播介紹：命運超市、教學、培訓">
+  <img class="jlf-hero-art" src="homepage-20261218.jpeg" width="1672" height="941" alt="紫鹿老師與東方紫易經文化傳播介紹：命運超市、教學、培訓">
 
   <div class="jlf-hero-copy">
 
@@ -69,7 +69,7 @@ function boot(){
       ✦ 以數觀象 · 以卦察勢 · 以理明心 ✦
     </div>
 
-    <h1>筠玲易數</h1>
+    <h1>紫鹿老師</h1>
 
     <h2>
       解析命運的軌跡 · 掌握人生的方向
@@ -92,7 +92,7 @@ function boot(){
     才知道下一步怎麼走。
 
     <b>
-      筠玲老師
+      紫鹿老師
     </b>
   </div>
 
@@ -316,7 +316,7 @@ function boot(){
   <div class="jlf-date-copy">
 
     <h2>
-      擇吉看日
+      黃道吉日
     </h2>
 
     <p>
@@ -328,7 +328,7 @@ function boot(){
     </p>
 
     <a href="rz.html">
-      開始看日子 ›
+      查看黃道吉日 ›
     </a>
 
   </div>
@@ -358,7 +358,7 @@ function boot(){
 
   <div class="jlf-consult">
 
-    <div class="jlf-mini-teacher" role="img" aria-label="筠玲老師"></div>
+    <div class="jlf-mini-teacher" role="img" aria-label="紫鹿老師"></div>
 
     <div>
 
@@ -367,7 +367,7 @@ function boot(){
       </h3>
 
       <p>
-        筠玲老師提供一對一專業諮詢服務，深入分析您的命盤。
+        紫鹿老師提供一對一專業諮詢服務，深入分析您的命盤。
       </p>
 
     </div>
@@ -386,7 +386,7 @@ function boot(){
     <div>
 
       <b>
-        加入筠玲老師 LINE
+        加入紫鹿老師 LINE
       </b>
 
       <small>
@@ -420,7 +420,7 @@ function boot(){
   <span>▣ 隱私保密</span>
 
   <small>
-    © 2026 筠玲易數 · All Rights Reserved.
+    © 2026 紫鹿老師 · All Rights Reserved.
   </small>
 
 </footer>
@@ -448,7 +448,7 @@ function boot(){
   innerHead.id='jli-head';
   innerHead.innerHTML=`
     <div class="jli-top">
-      <button class="jli-brand" type="button"><span>筠</span><b>筠玲易數<small>命理智慧・人生方向</small></b></button>
+      <button class="jli-brand" type="button"><span>紫</span><b>紫鹿老師<small>命理智慧・人生方向</small></b></button>
       <button class="jli-home" type="button">返回首頁</button>
     </div>
     <div class="jli-hero">
@@ -1896,7 +1896,7 @@ body.jlf-feature-mode
 
 
 
-/* 擇吉看日 */
+/* 黃道吉日 */
 
 .jlf-date{
   min-height:126px;
